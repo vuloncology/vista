@@ -6,9 +6,8 @@
 ## Scan Your Device. Understand Your Risk. Take Action.
 **Vulnerability Inspection of Systems Through AI (VISTA)** is a lightweight, transparent script that collects system-level information from your device and combines it with carefully embedded curated prompts. Designed to work with any mainstream generative AI platforms such as ChatGPT, Gemini, Grok, and Claude, VISTA helps identify potential security vulnerabilities, misconfigurations, and security risks, producing a clear, non-technical, and actionable vulnerability report that anyone can understand and follow. 
 
-```
-Run VISTA → Upload/Submit VISTA report to AI → AI Generates Vulnerability Assessment
-```
+
+![VISTA Demonstration](Demo/vista-demo.gif)
 
 View a <a href="https://github.com/vuloncology/vista/tree/main/Assessment_Samples">Sample Vulnerability Report</a> or upload a sample VISTA file to your preferred AI platform to see how it works before running VISTA on your own device.
 
