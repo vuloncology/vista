@@ -1,13 +1,13 @@
 
 
-**Watch the 1 minute demo for Windows. The basic concept is the same for Linux and macOS:**
+**Watch the 4 minute demo for Windows, macOS, and Linux:**
 <p align="center">
-    <a href="https://youtu.be/yEAGJoJd4mA">
+    <a href="https://youtu.be/dpPyDAU-yPA">
         <img src="https://vuloncology.com/vista/vista-thumbnail.webp"
              alt="Watch the VISTA Demonstration" width="75%">
     </a>
     <br>
-    <a href="https://youtu.be/yEAGJoJd4mA">
+    <a href="https://youtu.be/dpPyDAU-yPA">
         <img src="https://img.shields.io/badge/Watch_VISTA_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white"
              alt="Watch the VISTA Demo">
     </a>
